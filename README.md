@@ -1,7 +1,7 @@
 # NHS Hour Logger Guide
 
 **Hudson Brackeen**  
-*Uploaded for the MIT Maker Portfolio*
+*Uploaded for the Undergraduate Admission Portfolios*
 
 > **For reviewers:** This is an extensive document that outlines the majority of the systems housed in this project. I understand your time is limited, so I would recommend briefly reviewing the phase outline below to understand my developmental process.
 
